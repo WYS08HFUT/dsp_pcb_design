@@ -1,0 +1,95 @@
+{
+  "erc": {
+    "source": "Arduino_Nano.kicad_sch",
+    "version": "10.0.9",
+    "ignored_checks": [
+      "single_global_label",
+      "four_way_junction",
+      "footprint_filter"
+    ],
+    "sheets": {
+      "count": 27,
+      "by_severity_type": {
+        "error/power_pin_not_driven": 4,
+        "warning/isolated_pin_label": 23
+      }
+    },
+    "totals": {
+      "error": 4,
+      "warning": 23
+    }
+  },
+  "drc": {
+    "source": "Arduino_Nano.kicad_pcb",
+    "version": "10.0.9",
+    "ignored_checks": [
+      "missing_courtyard",
+      "track_not_centered_on_via",
+      "tuning_profile_track_geometries",
+      "footprint_filters_mismatch",
+      "pth_inside_courtyard",
+      "npth_inside_courtyard"
+    ],
+    "violations": {
+      "count": 11,
+      "by_severity_type": {
+        "warning/lib_footprint_issues": 4,
+        "warning/lib_footprint_mismatch": 2,
+        "warning/silk_edge_clearance": 5
+      }
+    },
+    "unconnected_items": {
+      "count": 2,
+      "by_severity_type": {
+        "error/unconnected_items": 2
+      }
+    },
+    "schematic_parity": {
+      "count": 0,
+      "by_severity_type": {}
+    },
+    "totals": {
+      "warning": 11,
+      "error": 2
+    }
+  },
+  "gerber": [
+    "Arduino_Nano-B_Cu.gbr",
+    "Arduino_Nano-B_Mask.gbr",
+    "Arduino_Nano-B_Silkscreen.gbr",
+    "Arduino_Nano-Edge_Cuts.gbr",
+    "Arduino_Nano-F_Cu.gbr",
+    "Arduino_Nano-F_Mask.gbr",
+    "Arduino_Nano-F_Silkscreen.gbr"
+  ],
+  "PTH": 30,
+  "NPTH": 4,
+  "positions.csv": [
+    "J1",
+    "J2"
+  ],
+  "bom.csv": [
+    "J1",
+    "J2"
+  ],
+  "netlist_nets": 28,
+  "ipc_records": 34,
+  "pdf_bytes": 57534,
+  "step": {
+    "components": [
+      "J1",
+      "J2"
+    ],
+    "bytes": 607569
+  },
+  "backdrill_files_by_tool_and_hit": {
+    "T1C0.610 X19.0Y-10.0": [
+      "serialization_only-front-in1-backdrill.drl",
+      "serialization_only_Backdrills_Drill_1_2.drl"
+    ],
+    "T1C0.620 X22.0Y-10.0": [
+      "serialization_only-in2-back-backdrill.drl",
+      "serialization_only_Backdrills_Drill_4_3.drl"
+    ]
+  }
+}

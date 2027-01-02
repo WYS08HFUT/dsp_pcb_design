@@ -1,0 +1,294 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-31T12:27:25",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "schematic_parity": [],
+    "source": "Arduino_Nano.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 12 [GND] of J2",
+                    "pos": {
+                        "x": 131.75,
+                        "y": 83.49
+                    },
+                    "uuid": "e42de06a-a23e-4b19-a7dd-983bb2e05872"
+                },
+                {
+                    "description": "PTH pad 14 [GND] of J1",
+                    "pos": {
+                        "x": 136.83,
+                        "y": 98.73
+                    },
+                    "uuid": "d0465e40-0aa4-4861-9c5a-70292391ff96"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 13 [/~{RESET}] of J2",
+                    "pos": {
+                        "x": 134.29,
+                        "y": 83.49
+                    },
+                    "uuid": "bffdb388-5371-4cce-a10e-7926fb47c54a"
+                },
+                {
+                    "description": "PTH pad 13 [/~{RESET}] of J1",
+                    "pos": {
+                        "x": 134.29,
+                        "y": 98.73
+                    },
+                    "uuid": "1d1d276d-d62b-4147-84a3-b4964a90180b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 82.22
+                    },
+                    "uuid": "990671be-c3fa-479d-bfc0-66eb8bef99b8"
+                },
+                {
+                    "description": "Segment of J1 on B.Silkscreen",
+                    "pos": {
+                        "x": 105.08,
+                        "y": 97.4
+                    },
+                    "uuid": "cbd69431-74db-4b47-9383-9098182fa7b0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 82.22
+                    },
+                    "uuid": "990671be-c3fa-479d-bfc0-66eb8bef99b8"
+                },
+                {
+                    "description": "Segment of J1 on B.Silkscreen",
+                    "pos": {
+                        "x": 140.7,
+                        "y": 97.4
+                    },
+                    "uuid": "6cc11f3d-357e-45e9-9cac-185bc330a05b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 82.22
+                    },
+                    "uuid": "990671be-c3fa-479d-bfc0-66eb8bef99b8"
+                },
+                {
+                    "description": "Segment of J2 on B.Silkscreen",
+                    "pos": {
+                        "x": 102.48,
+                        "y": 82.16
+                    },
+                    "uuid": "12cba728-8a6a-429c-9e8d-75e95c64bdff"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 82.22
+                    },
+                    "uuid": "990671be-c3fa-479d-bfc0-66eb8bef99b8"
+                },
+                {
+                    "description": "Segment of J2 on B.Silkscreen",
+                    "pos": {
+                        "x": 105.08,
+                        "y": 82.16
+                    },
+                    "uuid": "829dca95-778b-4a04-89d7-ad98d03d0e6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 82.22
+                    },
+                    "uuid": "990671be-c3fa-479d-bfc0-66eb8bef99b8"
+                },
+                {
+                    "description": "Segment of J2 on B.Silkscreen",
+                    "pos": {
+                        "x": 140.7,
+                        "y": 82.16
+                    },
+                    "uuid": "28ad498d-4001-4bc7-8c1c-2145e15ef15e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Footprint 'MountingHole_65mil' not found in library 'Arduino_MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH2",
+                    "pos": {
+                        "x": 101.27,
+                        "y": 83.49
+                    },
+                    "uuid": "2bf8febf-ca69-456d-bda8-117371d230e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_65mil' not found in library 'Arduino_MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH4",
+                    "pos": {
+                        "x": 141.91,
+                        "y": 98.73
+                    },
+                    "uuid": "7b496ed4-888b-41b4-97e5-550d870f2a92"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_65mil' not found in library 'Arduino_MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH1",
+                    "pos": {
+                        "x": 101.27,
+                        "y": 98.73
+                    },
+                    "uuid": "a9c8ade0-bde8-4487-90a0-9bf6e46f9611"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'MountingHole_65mil' not found in library 'Arduino_MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint MH3",
+                    "pos": {
+                        "x": 141.91,
+                        "y": 83.49
+                    },
+                    "uuid": "dbffe1e5-1b37-4e26-af6a-dafd31ef4aa8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x15_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 103.81,
+                        "y": 98.73
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000551fc1fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x15_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 103.81,
+                        "y": 83.49
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000551fc21e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}

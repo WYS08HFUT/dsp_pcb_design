@@ -1,0 +1,46 @@
+[2026-12-31T13:09:46+08:00] $ /Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli version
+10.0.9
+[exit=0]
+[2026-12-31T13:09:47+08:00] $ /opt/homebrew/bin/python3 --version
+Python 3.15.3
+[exit=0]
+[2026-12-31T13:09:47+08:00] $ /opt/homebrew/bin/pdftotext -v
+pdftotext version 26.12.0
+Copyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org
+Copyright 1996-2011, 2022 Glyph & Cog, LLC
+[exit=0]
+[2026-12-31T13:09:47+08:00] $ /opt/homebrew/bin/python3 -B -m unittest discover -s scripts/checks -p test_p1_interfaces.py -v
+test_lost_pdf_columns (test_p1_interfaces.ContactTests.test_lost_pdf_columns) ... ok
+test_missing_contact (test_p1_interfaces.ContactTests.test_missing_contact) ... ok
+test_pdf_revision_change (test_p1_interfaces.ContactTests.test_pdf_revision_change) ... ok
+test_reversed_tx_pair (test_p1_interfaces.ContactTests.test_reversed_tx_pair) ... ok
+test_truncated_pdf_table (test_p1_interfaces.ContactTests.test_truncated_pdf_table) ... ok
+test_wrong_face (test_p1_interfaces.ContactTests.test_wrong_face) ... ok
+test_wrong_mating_order (test_p1_interfaces.ContactTests.test_wrong_mating_order) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.004s
+
+OK
+[exit=0]
+[2026-12-31T13:09:47+08:00] $ /opt/homebrew/bin/python3 scripts/checks/p1_interfaces.py
+Figure 15-1 and Tables 15-1/2 transcription: 60 contacts {'return': 20, 'in': 16, 'bidir': 4, 'power_in': 4, 'out': 16}
+MSA PDF comparison skipped
+OIF PDF hash check skipped
+PAM4: 53.125 GBd, 106.250 Gb/s per lane, Nyquist 26.5625 GHz
+OIF 25-1 SCD11 < -15.0 dB, 25-2 SDC22 < -15.0 dB
+OIF Tables 25-1/4 SCC22 <= -4.25625 dB
+OIF upper frequency min(0.8*fb,43 GHz) = 42.5000 GHz
+Scope: external interface cross-check only. No P1 release or channel test.
+[exit=0]
+[2026-12-31T13:09:47+08:00] $ /opt/homebrew/bin/python3 scripts/checks/p1_interfaces.py --msa /private/tmp/pcb_prompt_verify/OSFP_Module_Specification_Rev5_22.pdf --oif /private/tmp/pcb_prompt_verify/OIF-CEI-06.0.pdf
+Figure 15-1 and Tables 15-1/2 transcription: 60 contacts {'return': 20, 'in': 16, 'bidir': 4, 'power_in': 4, 'out': 16}
+OSFP_Module_Specification_Rev5_22.pdf SHA-256 c8e80dda50e85b1d4ec96c88642d8a9ed0ed254124f9442f20c51559533850eb
+Table 15-2 (pp.160-161) matched 60 numbers, signals, directions and mating orders
+OIF-CEI-06.0.pdf SHA-256 4a5b04454048ab490d5affaaafef221991c2856cb6b75d9e9f078eee28eb3f21
+PAM4: 53.125 GBd, 106.250 Gb/s per lane, Nyquist 26.5625 GHz
+OIF 25-1 SCD11 < -15.0 dB, 25-2 SDC22 < -15.0 dB
+OIF Tables 25-1/4 SCC22 <= -4.25625 dB
+OIF upper frequency min(0.8*fb,43 GHz) = 42.5000 GHz
+Scope: external interface cross-check only. No P1 release or channel test.
+[exit=0]
